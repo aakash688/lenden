@@ -1,0 +1,76 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Secrets & local env (never commit)
+.env
+.env.*
+!.env.example
+!**/.env.example
+!**/*.env.example
+!**/*.example
+!**/*.example.*
+*.pem
+*.p12
+*.key
+serviceAccount*.json
+firebase-adminsdk*.json
+
+# Logs / temp
+*.log
+error_log.txt
+deploy_edge_payload.json
+*.tmp
+*.temp
+
+# ---------------- Flutter (lenden_mobile) ----------------
+lenden_mobile/.dart_tool/
+lenden_mobile/.flutter-plugins
+lenden_mobile/.flutter-plugins-dependencies
+lenden_mobile/.packages
+lenden_mobile/.pub-cache/
+lenden_mobile/.pub/
+lenden_mobile/build/
+lenden_mobile/**/build/
+lenden_mobile/android/.gradle/
+lenden_mobile/coverage/
+lenden_mobile/**/google-services_old.json
+lenden_mobile/**/doc/api/
+lenden_mobile/**/ios/Flutter/.last_build_id
+lenden_mobile/**/ios/Pods/
+lenden_mobile/**/ios/.symlinks/
+lenden_mobile/**/macos/Pods/
+lenden_mobile/**/macos/Flutter/ephemeral/
+lenden_mobile/**/linux/flutter/ephemeral/
+lenden_mobile/**/windows/flutter/ephemeral/
+lenden_mobile/**/*.iml
+lenden_mobile/app.*.symbols
+lenden_mobile/app.*.map.json
+
+# ---------------- Next.js admin (lenden-admin) ----------------
+lenden-admin/node_modules/
+lenden-admin/.next/
+lenden-admin/out/
+lenden-admin/dist/
+lenden-admin/.vercel/
+lenden-admin/next-env.d.ts
+lenden-admin/.env.local
+lenden-admin/.env*.local
+
+# ---------------- Supabase CLI ----------------
+supabase/.temp/
+supabase/.branches/
+
+# ---------------- Misc ----------------
+*.zip
+*.apk
+*.aab
+*.ipa
+.nyc_output/

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "532504717348",
+    "project_id": "lenden-appli",
+    "storage_bucket": "lenden-appli.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532504717348:android:3cafee97dae9f65aa210b1",
+        "android_client_info": {
+          "package_name": "com.example.lenden_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "532504717348-q2in394gc5qa0c6u2v8pj2fov93e60jt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lenden_mobile",
+            "certificate_hash": "2dedd4a8d84f8d7dba2ee1c009047eb05ecfdb77"
+          }
+        },
+        {
+          "client_id": "532504717348-h6mmsg4lji0u60ffqqr47mnkt5nq0c3g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMVn7EUZ3Gn23SuxrJPSn4P_S_xfuZBKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "532504717348-h6mmsg4lji0u60ffqqr47mnkt5nq0c3g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

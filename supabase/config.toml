@@ -1,0 +1,26 @@
+[project]
+# Replace with your actual project reference
+# Get this from: Supabase Dashboard -> Project Settings -> API
+project_ref = "your-project-ref"
+
+[api]
+# Enable or disable automatic server restart
+restart = true
+
+[edge_functions]
+# Enable debugging info
+debug = true
+
+# Environment variables (set these as secrets in production)
+# supabase secrets set FAST2SMS_API_KEY=your_key
+# supabase secrets set FCM_SERVER_KEY=your_key
+
+[auth]
+enabled = true
+# Allow additional redirect URLs
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000"]
+
+[db]
+# Database settings
+pooler_enabled = false
